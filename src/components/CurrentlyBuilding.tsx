@@ -3,7 +3,7 @@ import SectionHeading from './SectionHeading';
 import { projectPages } from '../pages/projects/index';
 
 const focus = [
-  { project: 'chromoly', phase: 'Zero-copy Rust FFM bridge · v1.0.0' },
+  { project: 'chromoly', phase: 'Paper + Velocity Rust FFM bridge · v1.1.0' },
   { project: 'quantum-mind-research', phase: 'Integrity decay sweeps · cutoff 0.15' },
   { project: 'cipher', phase: 'Wave Lab + Secure Mode · v1.1.1' }
 ];

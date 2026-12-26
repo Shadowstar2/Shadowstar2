@@ -1,6 +1,14 @@
 {
-  "lastSyncedAt": "2026-12-26T19:41:16.399Z",
+  "lastSyncedAt": "2026-12-26T19:45:20.266Z",
   "entries": [
+    {
+      "date": "2026-12-26",
+      "text": "chore: sync weekly changelog snapshot",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "4c1cbfcb13dafc0a8f5c53a2e6d33bf529a57136",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/4c1cbfcb13dafc0a8f5c53a2e6d33bf529a57136"
+    },
     {
       "date": "2026-12-26",
       "text": "docs: update header level for 'Contact Me' section",
