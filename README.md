@@ -2,8 +2,6 @@
 
 You can find all of my websites, tools, and projects on my website: [Portfolio](https://yang-qi.pages.dev)
 
----
-
 Some of my favourites:
 - [Cipher](https://cipher-1qh.pages.dev): A two mode cryptography app with both an experimental wave lab and a browser-native AES-GCM authenticated encryption tool
 - [Chromoly](https://github.com/Shadowstar2/Chromoly): A single jar plugin for Paper and Velocity backed by a zero-copy off-heap Rust bridge designed to offload heavy compute and lower GC times.
