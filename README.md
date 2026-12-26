@@ -8,8 +8,6 @@ Some of my favourites:
 - [Shadow Proxy](https://github.com/Shadowstar2/Cloudflare-Proxy): An edge-relayed web proxy with a service worker and session lifecycles.
 - [SimpleChat Lite](https://github.com/Shadowstar2/SimpleChat-Lite): A lightweight browser chat application hosted on Cloudflare Workers, with React, a Worker, D1, and optionally R2 Object storage for custom avatars.
 
----
-
 # Contact Me:
 - Email: shadowstardev@gmail.com
 - Discord: shadowstar_2
