@@ -1,21 +1,197 @@
 {
-  "lastSyncedAt": "2026-12-26T01:22:54.683Z",
+  "lastSyncedAt": "2026-12-26T19:41:16.399Z",
   "entries": [
     {
       "date": "2026-12-26",
+      "text": "docs: update header level for 'Contact Me' section",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "802f54952b33da865cd2735399d7ea896fb427e3",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/802f54952b33da865cd2735399d7ea896fb427e3"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: fix punctuation in Cipher project description",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "0fdeb20343a6d0b62bc54464416f0099928a97fc",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/0fdeb20343a6d0b62bc54464416f0099928a97fc"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: update README formatting",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "9965528ddf06bd094188639511e218ad0be41aa1",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/9965528ddf06bd094188639511e218ad0be41aa1"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: clean up README formatting",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "fa2ba9c2dfb19dae5152d4cbb16f221d8f9bf844",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/fa2ba9c2dfb19dae5152d4cbb16f221d8f9bf844"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: update README formatting",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "26eb210cc955c020f84a5762256f294d439e1202",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/26eb210cc955c020f84a5762256f294d439e1202"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: add personal bio and project links to README",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "2218e648448d2863f985375bf2004420c5d4333e",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/2218e648448d2863f985375bf2004420c5d4333e"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "fix: always sync unsynced repos and include Vanadium-Anticheat commits",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "110155cf40cb1de11397e01cdedd77d9698e3454",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/110155cf40cb1de11397e01cdedd77d9698e3454"
+    },
+    {
+      "date": "2026-12-26",
       "text": "chore: reduce live changelog cache TTL to 2m and sync Vanadium-Anticheat commits",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "02e182027a9f3822f698ea90e9fb14e678fbefb9",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/02e182027a9f3822f698ea90e9fb14e678fbefb9"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/02e182027a9f3822f698ea90e9fb14e678fbefb9"
     },
     {
       "date": "2026-12-26",
       "text": "feat: update Chromoly details and handle empty repos in changelog sync",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "fd32a910cb8e376e946bcb95a54003076b93a2bd",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "chore(release): bump version to 1.1.0",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "931ee788dcf2b99de3b2f49c5e2cacc84cf3f8d4",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/931ee788dcf2b99de3b2f49c5e2cacc84cf3f8d4"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: document Paper 1.21+ and Velocity 3.x single-JAR deployment",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "0a46c0464ef080cb6fac54081c9b9956df5c88fd",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/0a46c0464ef080cb6fac54081c9b9956df5c88fd"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "test: add dual-platform descriptor, isolation, and engine lifecycle tests",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "c3773e5c5526049c5baa0dd9ded68958dd1e6c8a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/c3773e5c5526049c5baa0dd9ded68958dd1e6c8a"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(platforms): add Paper and Velocity entrypoints sharing ChromolyEngine",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "c3938912c6b2f4994761c146444edd8f1ba1c3fb",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/c3938912c6b2f4994761c146444edd8f1ba1c3fb"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "refactor(core): extract platform-agnostic engine into dev.chromoly.core",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "61e3d6beaab497fc7ac4fcf1fe075acc40cd9c9a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/61e3d6beaab497fc7ac4fcf1fe075acc40cd9c9a"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "chore(build): add Velocity 3.x API and dual-platform descriptors",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "e1e12a8a16a1f6f65cc0a506b2254d111d0e7c91",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/e1e12a8a16a1f6f65cc0a506b2254d111d0e7c91"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: document ring-size-mb, resident cap, and backpressure telemetry",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "ae8b36bdec114b21d079f299e90e9ff6f186fd4a",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/ae8b36bdec114b21d079f299e90e9ff6f186fd4a"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "test: cover ring sizing, resident cap enforcement, and backpressure",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "eba44f63e2a019811c1466e9a684709f449d47ac",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/eba44f63e2a019811c1466e9a684709f449d47ac"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(runtime): add async backpressure warnings and resident status telemetry",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "50426754afd7c76d5e8e209808c484b06e13a9b0",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/50426754afd7c76d5e8e209808c484b06e13a9b0"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(config): add ring-size-mb and max-resident-memory-mb settings",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "a3044a1b96848e0f3f460696cf9cf4dc9b6b9598",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/a3044a1b96848e0f3f460696cf9cf4dc9b6b9598"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(rust-core): add capped auto-scaled resident state pool and stats ABI",
+      "project": "chromoly",
+      "repo": "Chromoly",
+      "sha": "524e1cfa7229ecd0787457ea59dd2b038bdcfc5f",
+      "url": "https://github.com/Shadowstar2/Chromoly/commit/524e1cfa7229ecd0787457ea59dd2b038bdcfc5f"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(velocity): add per-server scheduled auto-broadcasts (v1.3.1)",
+      "project": "simplebroadcast",
+      "repo": "SimpleBroadcast",
+      "sha": "2a9dafca09b0e69e89576471444fe9cc000b88f0",
+      "url": "https://github.com/Shadowstar2/SimpleBroadcast/commit/2a9dafca09b0e69e89576471444fe9cc000b88f0"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "test(chromoly): add backpressure defer/drop, stale-epoch, and profile preservation tests",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "658b00b6cfa73e83c9c2141a4a3f9bed50090461",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/658b00b6cfa73e83c9c2141a4a3f9bed50090461"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(checks): handle ring backpressure, stale epochs, and status telemetry",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "4a26f9638aabb33ebb02c771dbedd4379be55f58",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/4a26f9638aabb33ebb02c771dbedd4379be55f58"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "refactor(chromoly): switch to async submit/drain APIs with backpressure and epoch tracking",
+      "project": "vanadium-anticheat",
+      "repo": "Vanadium-Anticheat",
+      "sha": "a884980d8d8c7f79d39161505d1813371558e371",
+      "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/a884980d8d8c7f79d39161505d1813371558e371"
     },
     {
       "date": "2026-12-26",
@@ -82,124 +258,84 @@
       "url": "https://github.com/Shadowstar2/Vanadium-Anticheat/commit/9a0822c80e69ce3575427c37d33470576b75461c"
     },
     {
-      "date": "2026-12-26",
-      "text": "docs: document ring-size-mb, resident cap, and backpressure telemetry",
-      "project": "chromoly",
-      "repo": "Chromoly",
-      "sha": "ae8b36bdec114b21d079f299e90e9ff6f186fd4a",
-      "url": "https://github.com/Shadowstar2/Chromoly/commit/ae8b36bdec114b21d079f299e90e9ff6f186fd4a"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "test: cover ring sizing, resident cap enforcement, and backpressure",
-      "project": "chromoly",
-      "repo": "Chromoly",
-      "sha": "eba44f63e2a019811c1466e9a684709f449d47ac",
-      "url": "https://github.com/Shadowstar2/Chromoly/commit/eba44f63e2a019811c1466e9a684709f449d47ac"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "feat(runtime): add async backpressure warnings and resident status telemetry",
-      "project": "chromoly",
-      "repo": "Chromoly",
-      "sha": "50426754afd7c76d5e8e209808c484b06e13a9b0",
-      "url": "https://github.com/Shadowstar2/Chromoly/commit/50426754afd7c76d5e8e209808c484b06e13a9b0"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "feat(config): add ring-size-mb and max-resident-memory-mb settings",
-      "project": "chromoly",
-      "repo": "Chromoly",
-      "sha": "a3044a1b96848e0f3f460696cf9cf4dc9b6b9598",
-      "url": "https://github.com/Shadowstar2/Chromoly/commit/a3044a1b96848e0f3f460696cf9cf4dc9b6b9598"
-    },
-    {
-      "date": "2026-12-26",
-      "text": "feat(rust-core): add capped auto-scaled resident state pool and stats ABI",
-      "project": "chromoly",
-      "repo": "Chromoly",
-      "sha": "524e1cfa7229ecd0787457ea59dd2b038bdcfc5f",
-      "url": "https://github.com/Shadowstar2/Chromoly/commit/524e1cfa7229ecd0787457ea59dd2b038bdcfc5f"
-    },
-    {
       "date": "2026-12-25",
       "text": "chore: sync latest changelog snapshot",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "463d2c87bd834eaa8bff74dbac1d25177dd11f7a",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/463d2c87bd834eaa8bff74dbac1d25177dd11f7a"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/463d2c87bd834eaa8bff74dbac1d25177dd11f7a"
     },
     {
       "date": "2026-12-25",
       "text": "feat: add Chromoly project page, diagram, and changelog integration",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "0fbc0d792da3a1c20bd43692192a792b5d62d9d7",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/0fbc0d792da3a1c20bd43692192a792b5d62d9d7"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/0fbc0d792da3a1c20bd43692192a792b5d62d9d7"
     },
     {
       "date": "2026-12-25",
       "text": "style: match GitHub and pagination box brightness to live website button",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/1f2ae1125eb3d9b80a7f3a6fd0dd9177ad6c49c8"
     },
     {
       "date": "2026-12-25",
       "text": "feat: paginate individual project changelogs at 12 entries per page",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "8eb134bc5adcab9d4f40b2111f6d92b260576e92",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/8eb134bc5adcab9d4f40b2111f6d92b260576e92"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/8eb134bc5adcab9d4f40b2111f6d92b260576e92"
     },
     {
       "date": "2026-12-25",
       "text": "feat: include Cloudflare-Proxy commits under shadow-proxy in changelogs",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "a65729acec6c0887c73b2346d535ff5a57e160de",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a65729acec6c0887c73b2346d535ff5a57e160de"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/a65729acec6c0887c73b2346d535ff5a57e160de"
     },
     {
       "date": "2026-12-25",
       "text": "feat: add Discord/Minecraft handle and database tools to About and Tools",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "bee732b7126b05ac2017259523dc993236ebd974",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/bee732b7126b05ac2017259523dc993236ebd974"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/bee732b7126b05ac2017259523dc993236ebd974"
     },
     {
       "date": "2026-12-25",
       "text": "feat: link project repos and websites and exclude Cloudflare-Proxy from changelogs",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "a7e4068bac24ea063ee5f4154c8438b6a52ca9c6",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a7e4068bac24ea063ee5f4154c8438b6a52ca9c6"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/a7e4068bac24ea063ee5f4154c8438b6a52ca9c6"
     },
     {
       "date": "2026-12-25",
       "text": "feat: paginate changelog at 50 entries and remove static fallbacks",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "5a3e77a65c314950d8e2a2020b8096d9daacc510",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/5a3e77a65c314950d8e2a2020b8096d9daacc510"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/5a3e77a65c314950d8e2a2020b8096d9daacc510"
     },
     {
       "date": "2026-12-25",
       "text": "chore: sync weekly changelog snapshot",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "7e65f1688e3cb552dcb6f869aeddf9aa563ba178",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/7e65f1688e3cb552dcb6f869aeddf9aa563ba178"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/7e65f1688e3cb552dcb6f869aeddf9aa563ba178"
     },
     {
       "date": "2026-12-25",
       "text": "feat: add automated GitHub changelog with weekly snapshot and /changelog page",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/f9efc3cc06c8dfd0d931eb88dd5a5ff8fd82584d"
     },
     {
       "date": "2026-12-25",
@@ -636,10 +772,10 @@
     {
       "date": "2026-12-24",
       "text": "Sync Quantum Mind research changelog dates",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "34239260b4e9b15ddcffb6b9e4a65c690c2c78e6",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/34239260b4e9b15ddcffb6b9e4a65c690c2c78e6"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/34239260b4e9b15ddcffb6b9e4a65c690c2c78e6"
     },
     {
       "date": "2026-12-24",
@@ -684,50 +820,50 @@
     {
       "date": "2026-12-23",
       "text": "Move page sections and changelogs into components",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "a89e9ea2e0a557143569b07f6db5e36c787344be",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a89e9ea2e0a557143569b07f6db5e36c787344be"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/a89e9ea2e0a557143569b07f6db5e36c787344be"
     },
     {
       "date": "2026-12-23",
       "text": "Add SimpleChat Lite launch timeline",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "a3daa4b041ef96f1cee2c81bb3991e820528074b",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/a3daa4b041ef96f1cee2c81bb3991e820528074b"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/a3daa4b041ef96f1cee2c81bb3991e820528074b"
     },
     {
       "date": "2026-12-23",
       "text": "Add SimpleChat Lite project dossier",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "69e74cdebf9489aaeebc3d34653df9e67e87d3d7",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/69e74cdebf9489aaeebc3d34653df9e67e87d3d7"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/69e74cdebf9489aaeebc3d34653df9e67e87d3d7"
     },
     {
       "date": "2026-12-23",
       "text": "Extract home hero component",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "8698f0471e34e02b4543aa9f1d7cc98262f4f01a",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/8698f0471e34e02b4543aa9f1d7cc98262f4f01a"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/8698f0471e34e02b4543aa9f1d7cc98262f4f01a"
     },
     {
       "date": "2026-12-23",
       "text": "Move portfolio copy into page components",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "3197d4f1544115403b94754109daca2643f065ac",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/3197d4f1544115403b94754109daca2643f065ac"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/3197d4f1544115403b94754109daca2643f065ac"
     },
     {
       "date": "2026-12-23",
       "text": "Correct Quantum Mind Research date",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "06837d55b8dfef1396fde18851bbabc57413ffd5",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/06837d55b8dfef1396fde18851bbabc57413ffd5"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/06837d55b8dfef1396fde18851bbabc57413ffd5"
     },
     {
       "date": "2026-12-23",
@@ -980,10 +1116,10 @@
     {
       "date": "2026-12-22",
       "text": "Update Cipher dossier and center project previews",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "d1a7517fdb09a30a62bf244e38a7e14783c898b0",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/d1a7517fdb09a30a62bf244e38a7e14783c898b0"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/d1a7517fdb09a30a62bf244e38a7e14783c898b0"
     },
     {
       "date": "2026-12-22",
@@ -1108,82 +1244,82 @@
     {
       "date": "2026-12-19",
       "text": "Update contact details with Discord",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "935f089115eb3f12af7bab7a3daeba4c6b3e1d55",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/935f089115eb3f12af7bab7a3daeba4c6b3e1d55"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/935f089115eb3f12af7bab7a3daeba4c6b3e1d55"
     },
     {
       "date": "2026-12-19",
       "text": "Convert portfolio app to TypeScript",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "90e7cdcd813a3fdba05578bffc64c349c2d2eba6",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/90e7cdcd813a3fdba05578bffc64c349c2d2eba6"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/90e7cdcd813a3fdba05578bffc64c349c2d2eba6"
     },
     {
       "date": "2026-12-19",
       "text": "Expand tools and technology list",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "7d9f0901de0a581821a2c171f55c865b9bef40f7",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/7d9f0901de0a581821a2c171f55c865b9bef40f7"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/7d9f0901de0a581821a2c171f55c865b9bef40f7"
     },
     {
       "date": "2026-12-19",
       "text": "Scroll to top on route navigation",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "8ab4a8dfc04c741b8e5052bfc50ed7f18fdd9952",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/8ab4a8dfc04c741b8e5052bfc50ed7f18fdd9952"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/8ab4a8dfc04c741b8e5052bfc50ed7f18fdd9952"
     },
     {
       "date": "2026-12-19",
       "text": "Add SimpleBroadcast as a portfolio project",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "5f8923df9877fa92bcaeda6679354e66c2ce1874",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/5f8923df9877fa92bcaeda6679354e66c2ce1874"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/5f8923df9877fa92bcaeda6679354e66c2ce1874"
     },
     {
       "date": "2026-12-19",
       "text": "Expand About page and feature SimpleBroadcast",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "13aed5985f4ba5c33fbbcfc81a285952a4d1296d",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/13aed5985f4ba5c33fbbcfc81a285952a4d1296d"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/13aed5985f4ba5c33fbbcfc81a285952a4d1296d"
     },
     {
       "date": "2026-12-19",
       "text": "Rebuild Shadow Software portfolio with React Vite and Tailwind",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "cc9f85d95a53601369032ae94f8a87a712904006",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/cc9f85d95a53601369032ae94f8a87a712904006"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/cc9f85d95a53601369032ae94f8a87a712904006"
     },
     {
       "date": "2026-12-19",
       "text": "Modify personal information",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "c0b9807956d221baadd87779c870eeda4b3d3335",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/c0b9807956d221baadd87779c870eeda4b3d3335"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/c0b9807956d221baadd87779c870eeda4b3d3335"
     },
     {
       "date": "2026-12-19",
       "text": "Update portfolio branding to ShadowstarDev",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "3d942c09f8d99a8f34974bc00dd22fdcc5fdf037",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/3d942c09f8d99a8f34974bc00dd22fdcc5fdf037"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/3d942c09f8d99a8f34974bc00dd22fdcc5fdf037"
     },
     {
       "date": "2026-12-19",
       "text": "Initial portfolio site with project dossiers",
-      "project": "portfolio",
-      "repo": "portfolio",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
       "sha": "19cce7a1742f33f0a0bd928b54eb7d96c08779f9",
-      "url": "https://github.com/Shadowstar2/portfolio/commit/19cce7a1742f33f0a0bd928b54eb7d96c08779f9"
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/19cce7a1742f33f0a0bd928b54eb7d96c08779f9"
     },
     {
       "date": "2026-12-19",
