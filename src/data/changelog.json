@@ -1,6 +1,78 @@
 {
-  "lastSyncedAt": "2026-12-26T19:45:20.266Z",
+  "lastSyncedAt": "2026-12-27T04:05:23.810Z",
   "entries": [
+    {
+      "date": "2026-12-27",
+      "text": "fix: lock dark mode on modals, improve version picker, and add real instance icons",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "ec5ce27a2ea8b5419aedf3f59df9c051df86e118",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/ec5ce27a2ea8b5419aedf3f59df9c051df86e118"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "fix: load modrinth icons and improve dark card text contrast",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "783dc31309a7f7baa4cd3932a9f6e9fa540c1b4c",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/783dc31309a7f7baa4cd3932a9f6e9fa540c1b4c"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "fix: include fabric api and auto-install required modrinth deps",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "98806af4766d679a563f4e7e3e019363b3cb76bb",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/98806af4766d679a563f4e7e3e019363b3cb76bb"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "fix: polish dark widgets, mod cards, modrinth browser, and sidebar layout",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "c0fd91ba74d5f59c975082dfe194af397315e486",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/c0fd91ba74d5f59c975082dfe194af397315e486"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "feat: redesign ui, add instances, mod browser, legacy fabric, and app icon",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "aa6a15c3fba536111976e5408135c041a9093aad",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/aa6a15c3fba536111976e5408135c041a9093aad"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "feat: wire full mojang asset extraction and fabric game boot",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "d36534abb33adcd0e282685fd8ad7d3304a55abd",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/d36534abb33adcd0e282685fd8ad7d3304a55abd"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "feat: scaffold Lepton Launcher workspace",
+      "project": "lepton-launcher",
+      "repo": "Lepton-Launcher",
+      "sha": "63d367e7d714de1c250d4a74247be9303b8e8f57",
+      "url": "https://github.com/Shadowstar2/Lepton-Launcher/commit/63d367e7d714de1c250d4a74247be9303b8e8f57"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "docs: improve Cipher app description in README",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "88f557186fa88cb38d73157c1fde8475e635f57c",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/88f557186fa88cb38d73157c1fde8475e635f57c"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat: update Chromoly to v1.1.0, add Rust stack to tools, and sync changelog",
+      "project": "shadowstar2",
+      "repo": "Shadowstar2",
+      "sha": "778a7de18f2e29aef8a85f91638a866b502203d8",
+      "url": "https://github.com/Shadowstar2/Shadowstar2/commit/778a7de18f2e29aef8a85f91638a866b502203d8"
+    },
     {
       "date": "2026-12-26",
       "text": "chore: sync weekly changelog snapshot",
@@ -80,6 +152,22 @@
       "repo": "Shadowstar2",
       "sha": "fd32a910cb8e376e946bcb95a54003076b93a2bd",
       "url": "https://github.com/Shadowstar2/Shadowstar2/commit/fd32a910cb8e376e946bcb95a54003076b93a2bd"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "chore(deps): commit package-lock.json",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "9140da231ee50ffbfab4869d6db8368c533ee4be",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/9140da231ee50ffbfab4869d6db8368c533ee4be"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "feat(secure): upgrade KDF to Argon2id (cpro2) with cpro1 fallback",
+      "project": "cipher",
+      "repo": "Cipher",
+      "sha": "fdbcce10eec5f5aa52eb9bbc720ec0b56914d258",
+      "url": "https://github.com/Shadowstar2/Cipher/commit/fdbcce10eec5f5aa52eb9bbc720ec0b56914d258"
     },
     {
       "date": "2026-12-26",
