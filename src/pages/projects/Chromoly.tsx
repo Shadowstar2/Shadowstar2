@@ -6,7 +6,7 @@ import type { ProjectMeta } from '../../types';
 export const metadata: ProjectMeta = {
   slug: 'chromoly',
   name: 'Chromoly',
-  category: 'Web & Tools',
+  category: 'Minecraft & Games',
   accent: 'amber',
   status: 'ACTIVE',
   version: 'v1.1.0',

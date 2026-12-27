@@ -4,7 +4,7 @@ import { useProjectChangelog } from '../../lib/changelog';
 import type { ProjectMeta } from '../../types';
 
 export const metadata: ProjectMeta = {
-  slug: 'simplebroadcast', name: 'SimpleBroadcast', category: 'Web & Tools', accent: 'amber', status: 'OPEN SOURCE', version: 'v1.3.0',
+  slug: 'simplebroadcast', name: 'SimpleBroadcast', category: 'Minecraft & Games', accent: 'amber', status: 'OPEN SOURCE', version: 'v1.3.0',
   summary: 'A Kotlin broadcast plugin with separate Paper server and Velocity proxy modules.',
   image: '/images/simplebroadcast.svg', imageAlt: 'SimpleBroadcast Paper and Velocity module diagram', repository: 'https://github.com/Shadowstar2/SimpleBroadcast'
 };
