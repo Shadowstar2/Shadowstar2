@@ -1,18 +1,13 @@
 import { useState } from 'react';
 import PageHeading from './PageHeading';
 import ProjectGrid from './ProjectGrid';
-import SectionHeading from './SectionHeading';
 import { projectPages } from '../pages/projects/index';
 
-const MINECRAFT_CATEGORY = 'Minecraft & Games';
-const categories = ['All', 'Web & Tools', MINECRAFT_CATEGORY, 'Cryptography', 'Research'];
+const categories = ['All', 'Web & Tools', 'Minecraft & Games', 'Cryptography', 'Research'];
 
 export default function ProjectDirectory() {
   const [filter, setFilter] = useState('All');
   const projects = projectPages.map(({ meta }) => meta);
-
-  const mainProjects = projects.filter(project => project.category !== MINECRAFT_CATEGORY);
-  const minecraftProjects = projects.filter(project => project.category === MINECRAFT_CATEGORY);
   const visible = projects.filter(project => filter === 'All' || project.category === filter);
 
   return (
@@ -43,20 +38,7 @@ export default function ProjectDirectory() {
             </button>
           ))}
         </div>
-
-        {filter === 'All' ? (
-          <>
-            <ProjectGrid projects={mainProjects} />
-            {minecraftProjects.length > 0 && (
-              <div className="mt-10 border-t border-line pt-8">
-                <SectionHeading title={MINECRAFT_CATEGORY} note="Plugins / engines / mods" />
-                <ProjectGrid projects={minecraftProjects} />
-              </div>
-            )}
-          </>
-        ) : (
-          <ProjectGrid projects={visible} />
-        )}
+        <ProjectGrid projects={visible} />
       </section>
     </>
   );
