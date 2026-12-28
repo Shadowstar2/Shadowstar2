@@ -1,6 +1,6 @@
 ## Hi I'm Shadowstar2
 
-You can find all of my websites, tools, and projects on my website: [Portfolio](https://yang-qi.pages.dev)
+You can find all of my websites, tools, and projects on my [website](https://yang-qi.pages.dev)
 
 Some of my favourites:
 - [Cipher](https://cipher-1qh.pages.dev): A two-mode client-side cryptography app featuring an experimental Wave Encryption Lab and a Web Crypto / Argon2id AES-GCM encryption tool.
