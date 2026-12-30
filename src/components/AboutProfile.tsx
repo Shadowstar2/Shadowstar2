@@ -4,7 +4,10 @@ import SectionHeading from './SectionHeading';
 export default function AboutProfile() {
   return <section className="border-t border-line py-8">
     <SectionHeading title="How I work" note="Approach / practice"/>
-    <p className="mb-9 max-w-3xl text-sm leading-7 text-slate-400">I'm Yang, also known as ShadowstarDev and as Shadowstar_2 on Discord and in Minecraft. I enjoy taking a question from a rough idea to something I can run, inspect, and improve. I work independently, learning the tools a project needs and breaking bigger problems into small experiments. I track progress through incremental GitHub commits, use Python and Google Colab to explore simulations, and build web and edge software to turn useful ideas into working tools. My interests range from practical server utilities to exploratory research; across both, I value clear explanations, testable assumptions, and steady iteration.</p>
+    <div className="mb-9 max-w-3xl space-y-4 text-sm leading-7 text-slate-400">
+      <p>I'm Yang, also known as ShadowstarDev and Shadowstar_2, an independent high school developer and researcher building low-level systems, Minecraft tooling, and edge web applications.</p>
+      <p>Rather than writing boilerplate by hand, I treat software engineering as architecture and verification—orchestrating agentic workflows with strict compiler checks, parity benchmarks, and automated test gates to ship fast without breaking invariants. Whether I'm bridging Java FFM to zero-copy Rust compute in Chromoly, building a custom Fabric client and launcher ecosystem in Lepton, or running state-transition sweeps in Python, I care about measurable performance, clean abstractions, and shipping working code every day.</p>
+    </div>
   </section>;
 }
 
